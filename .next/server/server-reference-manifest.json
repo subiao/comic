@@ -1,0 +1,29 @@
+{
+  "node": {
+    "9704b06da2952bb96ba887fedf9d8dc2aa50c1b3": {
+      "workers": {
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5Cstudy%5C%5Ccomic%5C%5Csrc%5C%5Clib%5C%5Cai-service.ts%22%2C%5B%22generateComicScript%22%2C%22generateComicPanels%22%2C%22generateComicPanel%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    },
+    "bb7df099061ff2c791e3d055d43179bfe8498c3b": {
+      "workers": {
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5Cstudy%5C%5Ccomic%5C%5Csrc%5C%5Clib%5C%5Cai-service.ts%22%2C%5B%22generateComicScript%22%2C%22generateComicPanels%22%2C%22generateComicPanel%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    },
+    "cb7817554cd060bf4de80edba4952b05f3d5ae2b": {
+      "workers": {
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22D%3A%5C%5Cstudy%5C%5Ccomic%5C%5Csrc%5C%5Clib%5C%5Cai-service.ts%22%2C%5B%22generateComicScript%22%2C%22generateComicPanels%22%2C%22generateComicPanel%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}

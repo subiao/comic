@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="comic">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/node-v18.19.0-win-x64.zip!/" />
+      <root url="jar://$PROJECT_DIR$/nodejs-18.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
